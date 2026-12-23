@@ -1,0 +1,26 @@
+Total Sales = SUM(FactSales[Sales])
+
+Total Profit = SUM(FactSales[Profit])
+
+Profit Margin % = DIVIDE([Total Profit], [Total Sales])
+
+Sales PY =
+CALCULATE([Total Sales], DATEADD('Date'[Date], -1, YEAR))
+
+YoY Growth % =
+VAR CurrentSales = [Total Sales]
+VAR PreviousYearSales = [Sales PY]
+RETURN
+    IF(
+        ISBLANK(PreviousYearSales),
+        BLANK(),
+        DIVIDE(CurrentSales - PreviousYearSales, PreviousYearSales)
+    )
+
+Total Orders = DISTINCTCOUNT(FactSales[Order ID])
+
+Total Quantity = SUM(FactSales[Quantity])
+
+Average Discount % = AVERAGE(FactSales[Discount])
+
+Average Order Value = DIVIDE([Total Sales], [Total Orders])
