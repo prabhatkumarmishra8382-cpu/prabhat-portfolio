@@ -1,0 +1,17 @@
+Date =
+VAR MinOrderDate = MINX(ALL(FactSales), FactSales[Order Date])
+VAR MaxOrderDate = MAXX(ALL(FactSales), FactSales[Order Date])
+RETURN
+ADDCOLUMNS(
+    CALENDAR(DATE(YEAR(MinOrderDate),1,1), DATE(YEAR(MaxOrderDate),12,31)),
+    "Year", YEAR([Date]),
+    "Quarter", "Q" & FORMAT([Date], "Q"),
+    "Month Number", MONTH([Date]),
+    "Month", FORMAT([Date], "MMM"),
+    "Year-Month", FORMAT([Date], "YYYY-MM"),
+    "Year-Month Sort", YEAR([Date]) * 100 + MONTH([Date])
+)
+
+// Mark Date[Date] as the date column.
+// Sort Month by Month Number and Year-Month by Year-Month Sort.
+// Relationship: Date[Date] (1) -> FactSales[Order Date] (*).
