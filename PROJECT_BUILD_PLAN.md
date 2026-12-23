@@ -1,41 +1,29 @@
-# Portfolio Project Build Plan
+# Data Analytics Portfolio — Project Build Plan
 
-All three projects are **planned builds**. Do not describe their planned features as completed work until they are implemented, tested and documented.
+All three projects are reproducible portfolio builds. Treat them as completed only after importing the public datasets, running the workflows, validating results and saving screenshots.
 
-## 1. HireFlow AI — Job Application & Skill-Match Platform
-**Goal:** Build a job-search workspace demonstrating frontend, backend, database, authentication and AI integration fundamentals.
+## 1. Superstore Sales Analytics — Power BI
+1. Download the Superstore CSV dataset from its Kaggle source.
+2. Clean duplicates, blanks and data types in Power Query.
+3. Load the data model and create a marked Date table.
+4. Create DAX measures for Total Sales, Total Profit, Profit Margin and YoY Growth.
+5. Build KPI cards, monthly trends, region/category visuals and slicers.
+6. Validate totals against the source data and save the finished PBIX.
 
-Milestones:
-1. Create a responsive Next.js interface and reusable components.
-2. Add registration/login and protected routes.
-3. Implement job application CRUD, stage changes, search and filters.
-4. Design PostgreSQL tables and connect backend APIs.
-5. Add dashboard metrics and CSV export.
-6. Add a job-description skill extraction/matching feature.
-7. Add AI-assisted interview practice with clear validation and error handling.
-8. Test core flows and deploy with environment variables protected.
+## 2. Brazilian E-Commerce Analysis — PostgreSQL
+1. Download the Olist public dataset from Kaggle.
+2. Create relational PostgreSQL tables and import the CSV files.
+3. Run data-quality checks and document exclusions/assumptions.
+4. Analyze top products, monthly revenue, repeat customers using customer_unique_id and average order value.
+5. Demonstrate JOINs, CTEs, RANK() and LAG().
+6. Save query outputs and concise business findings.
 
-## 2. API Sentinel — API Testing & Quality Workspace
-**Goal:** Demonstrate API test design, request/response validation, browser/API automation and CI.
+## 3. Netflix Content Analysis — Python
+1. Download the Netflix Movies and TV Shows dataset from Kaggle.
+2. Use Jupyter Notebook and Pandas to inspect and clean missing values, duplicates and dates.
+3. Create Matplotlib charts for Movies vs TV Shows, yearly additions, top genres and countries.
+4. Add a concise, evidence-based insight below each chart.
+5. Run the notebook from top to bottom and save verified chart outputs.
 
-Milestones:
-1. Define a small sample REST API and endpoint collection.
-2. Create positive, negative, boundary and authentication test cases.
-3. Validate status codes, headers, JSON schema and response fields.
-4. Automate representative flows with Playwright.
-5. Produce a readable test report.
-6. Run the suite from GitHub Actions.
-
-## 3. DataPulse — Job Market Analytics Pipeline
-**Goal:** Demonstrate data cleaning, SQL analysis, reproducible data processing and dashboard communication.
-
-Milestones:
-1. Select a permitted, documented public dataset.
-2. Inspect columns, missing values, duplicates and data quality.
-3. Clean and transform records with Python/Pandas.
-4. Load cleaned data into relational tables.
-5. Write SQL queries for role, location, skills and time trends.
-6. Visualize the findings in a dashboard and document assumptions.
-
-## Suggested order
-Start with HireFlow AI because it most directly supports Junior Frontend / React / Full-Stack applications. Build API Sentinel next, then DataPulse.
+## Recommended execution order
+Complete the Superstore dashboard first, then the PostgreSQL e-commerce analysis, and finally the Netflix Python EDA. Publish screenshots, source files, dataset links and verified findings for each project.
