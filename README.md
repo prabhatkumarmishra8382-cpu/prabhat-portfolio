@@ -1,40 +1,25 @@
-# Prabhat Kumar Mishra — Developer Portfolio
+# Prabhat Kumar Mishra — Data Analytics Portfolio
 
-A responsive personal developer portfolio built with HTML, CSS and vanilla JavaScript. It uses a warm ivory canvas, sage/forest-green accents, accessible typography, mobile navigation and a light/dark theme switch.
+My portfolio now focuses on entry-level Data Analytics opportunities.
 
-## Website
-After GitHub Pages deployment, the expected URL is:
-https://prabhatkumarmishra8382-cpu.github.io/prabhat-portfolio/
+## Live portfolio
+- Main website: https://prabhatkumarmishra8382-cpu.github.io/prabhat-portfolio/
+- Analytics project hub: https://prabhatkumarmishra8382-cpu.github.io/prabhat-portfolio/analytics.html
 
-## Project structure
-- `site/index.html` — portfolio homepage
-- `site/assets/styles.css` — responsive layout and themes
-- `site/assets/script.js` — theme and mobile navigation interactions
-- `site/assets/prabhat-profile.webp` — optimized profile portrait
-- `site/resume.html` — printable resume page (use Print → Save as PDF)
-- `.github/workflows/pages.yml` — GitHub Pages deployment workflow
-- `PROJECT_BUILD_PLAN.md` — detailed scope and suggested build milestones
+## Core toolkit
+Advanced Excel; SQL (PostgreSQL and MySQL); Python; Pandas; Matplotlib; data cleaning; exploratory data analysis; reporting. HTML and JavaScript are additional programming languages.
 
-## Featured project concepts
-These are clearly labelled **Planned Build — not implemented** until the functionality is built, tested and documented:
-1. **HireFlow AI** — job application tracking, status pipeline, job-description skill matching and AI interview-preparation suggestions.
-2. **API Sentinel** — REST API test cases, response validation, Playwright automation and CI reports.
-3. **DataPulse** — Python/Pandas data cleaning, SQL analytics and a job-market trends dashboard.
+## Projects
+1. **Superstore Sales Analytics — Power BI:** Power Query cleaning workflow, date dimension, DAX KPIs and dashboard build plan. [Source and guide](projects/Superstore-Sales-Analytics/README.md)
+2. **Brazilian E-Commerce — PostgreSQL:** relational analysis, product revenue ranking, monthly revenue, repeat customers using customer_unique_id, and AOV. [Source and guide](projects/Olist-Ecommerce-Analysis/README.md)
+3. **Netflix Content Analysis — Python:** Pandas cleaning and Matplotlib visualizations for title types, additions, genres and countries. [Source and guide](projects/Netflix-Content-Analysis/README.md)
 
-## Run locally
-From the repository root:
-```bash
-python -m http.server 8000 --directory site
-```
-Open http://localhost:8000.
+## Project data and status
+The source code and setup instructions are published. Download each public dataset from the original Kaggle source, run the analysis, validate the outputs and add your own result screenshots before describing the project as fully completed. Raw third-party datasets are not included. The Power BI source package does not include a finished PBIX file.
 
-## Deployment
-The workflow in `.github/workflows/pages.yml` deploys `site/` on each push to `main`. In repository Settings → Pages, select **GitHub Actions** as the source if GitHub has not enabled it automatically. Then check Actions for the deployment result.
+## Education
+B.Sc. Mathematics — Lalit Narayan Mithila University (LNMU), Darbhanga, 2023.
 
-## Profile
-- B.Sc. Mathematics, Lalit Narayan Mithila University (LNMU), Darbhanga, 2023
-- Bengaluru, Karnataka, India
+## Contact
 - LinkedIn: https://www.linkedin.com/in/prabhat-kumar-mishra-569b96305/
 - GitHub: https://github.com/prabhatkumarmishra8382-cpu
-
-The projects are portfolio plans, not client or employment work. Update each project status only after implementation and verification.
